@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64">
+  <!-- antenna -->
+  <path d="M33 12 Q33 6 38 6" fill="none" stroke="#10222e" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="39" cy="6.5" r="4" fill="#ffd166" stroke="#10222e" stroke-width="2.5"/>
+  <!-- feet -->
+  <rect x="17" y="52" width="12" height="9" rx="4" fill="#10222e"/>
+  <rect x="35" y="52" width="12" height="9" rx="4" fill="#10222e"/>
+  <!-- body -->
+  <path d="M8 36 C8 19 18 10 32 10 C46 10 56 19 56 36 C56 48 48 55 32 55 C16 55 8 48 8 36 Z" fill="#3fd8c8" stroke="#10222e" stroke-width="3.2" stroke-linejoin="round"/>
+  <!-- belly highlight -->
+  <ellipse cx="32" cy="45" rx="13" ry="6.5" fill="#9ff4ea" opacity="0.85"/>
+  <!-- cheeks -->
+  <circle cx="16.5" cy="38" r="3.2" fill="#ff8fa3" opacity="0.85"/>
+  <circle cx="47.5" cy="38" r="3.2" fill="#ff8fa3" opacity="0.85"/>
+  <!-- eyes (looking right) -->
+  <ellipse cx="25" cy="30" rx="5" ry="6" fill="#ffffff"/>
+  <ellipse cx="40" cy="30" rx="5" ry="6" fill="#ffffff"/>
+  <circle cx="27" cy="31" r="2.8" fill="#10222e"/>
+  <circle cx="42" cy="31" r="2.8" fill="#10222e"/>
+  <circle cx="28" cy="29.8" r="0.9" fill="#ffffff"/>
+  <circle cx="43" cy="29.8" r="0.9" fill="#ffffff"/>
+  <!-- smile -->
+  <path d="M29 39 Q32.5 42.5 36 39" fill="none" stroke="#10222e" stroke-width="2.4" stroke-linecap="round"/>
+</svg>
